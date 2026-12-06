@@ -10,7 +10,7 @@ This is the entry point of the summaries of the exercises done in December 2026 
 - Group Anagrams [SOLVED_SUBOPTIMAL] (could improve more the algorithm to make it optimal)
 
 ## Two Pointers
--  Container With Most Water [NOT_SOLVED] 
+-  Container With Most Water [NOT_SOLVED] (did not remember the algorithm)
 
 ### To cluster
 - Product of Array Except Self [SOLVED_SUBOPTIMAL] - (almost perfect but the solution could be optimized further)
