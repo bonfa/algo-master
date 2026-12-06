@@ -11,7 +11,7 @@ This is the entry point of the summaries of the exercises done in December 2026 
 
 ## Two Pointers
 - Container With Most Water [NOT_SOLVED] (did not remember the algorithm)
-- 3Sum
+- 3Sum [SOLVED_SUBOPTIMAL] (did not remember the optimal solution)
 
 ### To cluster
 - Product of Array Except Self [SOLVED_SUBOPTIMAL] - (almost perfect but the solution could be optimized further)
