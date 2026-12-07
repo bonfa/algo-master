@@ -20,6 +20,7 @@ This is the entry point of the summaries of the exercises done in December 2026 
 - Find All Anagrams in a String [SOLVED_SUBOPTIMAL] (Even if the solution I provided is optimal in terms of O(.) notation, there is a slightly more performant solution)
 - Permutation in String [SOLVED_SUBOPTIMAL]
 - Longest Substring Without Repeating Characters [SOLVED_PERFECTLY]
+- Minimum Window Substring [SOLVED_SUBOPTIMAL] (the idea was right, but the algorithm could be optimized)
 
 ### To cluster
 - Product of Array Except Self [SOLVED_SUBOPTIMAL] - (almost perfect but the solution could be optimized further)
