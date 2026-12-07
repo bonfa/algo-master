@@ -16,6 +16,9 @@ This is the entry point of the summaries of the exercises done in December 2026 
 - Sort Colors [SOLVED_SUBOPTIMAL] (after 5 minutes looking for the right algorithm for the in place swap, I gave up)
 - Is subsequence - [SOLVED_PERFECTLY]
 
+## Sliding Window
+- Find All Anagrams in a String [SOLVED_SUBOPTIMAL] (Even if the solution I provided is optimal in terms of O(.) notation, there is a slightly more performant solution)
+
 ### To cluster
 - Product of Array Except Self [SOLVED_SUBOPTIMAL] - (almost perfect but the solution could be optimized further)
 - First Missing Positive [NOT_SOLVED] - (trivial to solve in suboptimal ways. but could not find the optimal one)
