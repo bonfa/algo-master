@@ -14,11 +14,12 @@ This is the entry point of the summaries of the exercises done in December 2026 
 - 3Sum [SOLVED_SUBOPTIMAL] (did not remember the optimal solution)
 - Trapping Rain Water [NOT_SOLVED]  (did not remember the algorithm and my solution was implementing correctly the wrong algorithm)
 - Sort Colors [SOLVED_SUBOPTIMAL] (after 5 minutes looking for the right algorithm for the in place swap, I gave up)
+- Is subsequence - [SOLVED_PERFECTLY]
 
 ### To cluster
 - Product of Array Except Self [SOLVED_SUBOPTIMAL] - (almost perfect but the solution could be optimized further)
 - First Missing Positive [NOT_SOLVED] - (trivial to solve in suboptimal ways. but could not find the optimal one)
-- Is subsequence - [SOLVED_PERFECTLY]
+
 
 
 
