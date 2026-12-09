@@ -24,6 +24,7 @@ This is the entry point of the summaries of the exercises done in December 2026 
 
 ## Prefix Sum
 - Product of Array Except Self [SOLVED_PERFECTLY] - (almost perfect but the solution could be optimized further)
+- Subarray Sum Equals K [NOT_SOLVED]  (I remembered properly the property of prefixSum, but then, I was not able to find the efficient way to implement the algorithm)
 
 ### To cluster
 - First Missing Positive [NOT_SOLVED] - (trivial to solve in suboptimal ways. but could not find the optimal one)
