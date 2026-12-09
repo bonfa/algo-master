@@ -29,6 +29,11 @@ This is the entry point of the summaries of the exercises done in December 2026 
 ##  Kadane's Algorithm
 - Maximum Subarray [NOT_SOLVED]
 
+##  Binary Search
+- Binary Search [NOT_SOLVED]
+- Find First and Last Position of Element in Sorted Array [SOLVED_SUBOPTIMAL] (I had to check the binary search implementation before being able to work on this)
+
+
 ### To cluster
 - First Missing Positive [NOT_SOLVED] - (trivial to solve in suboptimal ways. but could not find the optimal one)
 
