@@ -22,8 +22,10 @@ This is the entry point of the summaries of the exercises done in December 2026 
 - Longest Substring Without Repeating Characters [SOLVED_PERFECTLY]
 - Minimum Window Substring [SOLVED_SUBOPTIMAL] (the idea was right, but the algorithm could be optimized)
 
+## Prefix Sum
+- Product of Array Except Self [SOLVED_PERFECTLY] - (almost perfect but the solution could be optimized further)
+
 ### To cluster
-- Product of Array Except Self [SOLVED_SUBOPTIMAL] - (almost perfect but the solution could be optimized further)
 - First Missing Positive [NOT_SOLVED] - (trivial to solve in suboptimal ways. but could not find the optimal one)
 
 
