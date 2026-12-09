@@ -40,6 +40,7 @@ This is the entry point of the summaries of the exercises done in December 2026 
 
 ## Bit Manipulation
 - Single Number III [NOT_SOLVED] (did not remember the solution)
+- Counting Bits [NOT_SOLVED] (did not remember the solution)
 
 
 
