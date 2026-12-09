@@ -33,6 +33,7 @@ This is the entry point of the summaries of the exercises done in December 2026 
 - Binary Search [NOT_SOLVED]
 - Find First and Last Position of Element in Sorted Array [SOLVED_SUBOPTIMAL] (I had to check the binary search implementation before being able to work on this)
 - Search in Rotated Sorted Array [SOLVED_SUBOPTIMAL] (I had to check the binary search implementation before being able to work on this. Then, the code could be improved for readability)
+- Median of Two Sorted Arrays [NOT_SOLVED] 
 
 ### To cluster
 - First Missing Positive [NOT_SOLVED] - (trivial to solve in suboptimal ways. but could not find the optimal one)
