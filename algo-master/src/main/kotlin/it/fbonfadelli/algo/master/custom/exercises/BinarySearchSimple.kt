@@ -53,6 +53,25 @@ class BinarySearchSimple {
         return -1
     }
 
+    // another version
+    fun binarySearch2(array: IntArray, target: Int): Int {
+        var lowIndex = 0
+        var highIndex = array.size - 1
+
+        while(lowIndex <= highIndex) {
+            val mid = lowIndex + (highIndex - lowIndex) / 2
+
+            if (array[mid] == target)
+                return mid
+            else if (array[mid] > target)
+                highIndex = mid - 1
+            else
+                lowIndex = mid + 1
+        }
+
+        return -1
+    }
+
     private data class Problem(val input: Input, val expectedOutput: Int)
 
     private data class Input(val array: IntArray, val target:Int)
