@@ -36,9 +36,10 @@ This is the entry point of the summaries of the exercises done in December 2026 
 - Median of Two Sorted Arrays [NOT_SOLVED]
 
 ## Cyclic Sort
-- First Missing Positive [SOLVED_SUBOPTIMAL] - (actually solved perfectly, but it took me a bit more time than expected)
+- First Missing Positive [SOLVED_SUBOPTIMAL] (actually solved perfectly, but it took me a bit more time than expected)
 
-
+## Bit Manipulation
+- Single Number III [NOT_SOLVED] (did not remember the solution)
 
 
 
