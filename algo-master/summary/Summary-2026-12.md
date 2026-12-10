@@ -42,6 +42,9 @@ This is the entry point of the summaries of the exercises done in December 2026 
 - Single Number III [NOT_SOLVED] (did not remember the solution)
 - Counting Bits [NOT_SOLVED] (did not remember the solution)
 
+## Matrix
+- Spiral Matrix [SOLVED_SUBOPTIMAL] (actually solved perfectly, but it took me a bit more time than expected)
+
 
 
 
