@@ -44,6 +44,7 @@ This is the entry point of the summaries of the exercises done in December 2026 
 
 ## Matrix
 - Spiral Matrix [SOLVED_SUBOPTIMAL] (actually solved perfectly, but it took me a bit more time than expected)
+- Rotate Image [NOT_SOLVED] (made confusion with indexes)
 
 
 
