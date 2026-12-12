@@ -51,6 +51,7 @@ This is the entry point of the summaries of the exercises done in December 2026 
 - Add Two Numbers [SOLVED_SUBOPTIMAL] (I wrote in the input instead of allocating a new list)
 - Linked List Cycle II [NOT_SOLVED] (did not remember how to find the starting point of the cycle)
 - Remove Nth Node From End of List [SOLVED_SUBOPTIMAL] (did not find the solution to solve it in one pass) 
+- Reverse Nodes in k-Group [NOT_SOLVED]
 
 
 
