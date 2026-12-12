@@ -53,7 +53,8 @@ This is the entry point of the summaries of the exercises done in December 2026 
 - Remove Nth Node From End of List [SOLVED_SUBOPTIMAL] (did not find the solution to solve it in one pass) 
 - Reverse Nodes in k-Group [NOT_SOLVED]
 
-
+## Stack
+- Valid Parentheses [SOLVED_SUBOPTIMAL]
 
 
 
