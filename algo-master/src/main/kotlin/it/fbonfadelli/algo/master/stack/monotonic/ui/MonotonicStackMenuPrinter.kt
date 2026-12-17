@@ -7,6 +7,7 @@ import it.fbonfadelli.algo.master.stack.generic.exercises.ValidParentheses
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.DailyTemperatures
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.FinalPricesWithASpecialDiscountInAShop
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.NextGreaterElementI
+import it.fbonfadelli.algo.master.stack.monotonic.exercises.OnlineStockSpan
 
 object MonotonicStackMenuPrinter {
 
@@ -14,7 +15,7 @@ object MonotonicStackMenuPrinter {
         println("MONOTONIC STACK OPTIONS:")
         println("1. Next Greater Element I")
         println("2. Daily Temperatures")
-//        println("3. Online Stock Span")
+        println("3. Online Stock Span")
 //        println("4. 132 Pattern")
 //        println("5. Number of Visible People in a Queue")
 //        println("6. Largest Rectangle in Histogram")
@@ -29,6 +30,7 @@ object MonotonicStackMenuPrinter {
         when (input) {
             "1" -> NextGreaterElementI.main()
             "2" -> DailyTemperatures.main()
+            "3" -> OnlineStockSpan.main()
             "7" -> FinalPricesWithASpecialDiscountInAShop.main()
 
             Common.Commands.EXIT -> Common.Actions.sayGoodByeAndExit()
