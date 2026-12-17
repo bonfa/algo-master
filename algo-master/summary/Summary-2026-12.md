@@ -1,5 +1,6 @@
 # Summary
-This is the entry point of the summaries of the exercises done in December 2026 - Algomaster 75
+This is the entry point of the summaries of the exercises done in December 2026.
+Started with Algomaster 75, but soon realized I need to deep dive on specific topic (from Monotonic Stack onward, so I need to do more than that)
 
 ## Arrays and Strings Basics
 - Majority Element [SOLVED_SUBOPTIMAL] - (did not remember the algorithm)
@@ -56,7 +57,8 @@ This is the entry point of the summaries of the exercises done in December 2026 
 ## Stack
 - Valid Parentheses [SOLVED_SUBOPTIMAL]
 - Min Stack [NOT_SOLVED] (had not thought about the most obvious thing for keeping the minimum)
-- Largest Rectangle in Histogram [NOT_SOLVED] 
+- Largest Rectangle in Histogram [NOT_SOLVED]
+- Online Stock Span [SOLVED_SUBOPTIMAL]
 
 ## Queues
 - Sliding Window Maximum [NOT_SOLVED] 
