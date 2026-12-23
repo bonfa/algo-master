@@ -4,6 +4,7 @@ import it.fbonfadelli.algo.master.Common
 import it.fbonfadelli.algo.master.stack.generic.exercises.RemoveAllAdjacentDuplicatesInString
 import it.fbonfadelli.algo.master.stack.generic.exercises.RemovingStarsFromAString
 import it.fbonfadelli.algo.master.stack.generic.exercises.ValidParentheses
+import it.fbonfadelli.algo.master.stack.monotonic.exercises.CarFleet
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.DailyTemperatures
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.FinalPricesWithASpecialDiscountInAShop
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.NextGreaterElementI
@@ -22,6 +23,7 @@ object MonotonicStackMenuPrinter {
 //        println("6. Largest Rectangle in Histogram")
         println("7. Final Prices With a Special Discount in a Shop")
         println("8. Shortest Unsorted Continuous Subarray")
+        println("9. Car Fleet")
         println()
         println(Common.Messages.EXIT)
         println(Common.Messages.BACK)
@@ -35,6 +37,7 @@ object MonotonicStackMenuPrinter {
             "3" -> OnlineStockSpan.main()
             "7" -> FinalPricesWithASpecialDiscountInAShop.main()
             "8" -> ShortestUnsortedContinuousSubarray.main()
+            "9" -> CarFleet.main()
 
             Common.Commands.EXIT -> Common.Actions.sayGoodByeAndExit()
             Common.Commands.BACK -> Common.Actions.goBackToMainMenu()
