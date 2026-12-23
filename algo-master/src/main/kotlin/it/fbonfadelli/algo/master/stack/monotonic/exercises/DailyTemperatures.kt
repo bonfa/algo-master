@@ -29,16 +29,18 @@ class DailyTemperatures {
     }
 
     fun execute(temperatures: IntArray): IntArray {
-        val answers = IntArray(temperatures.size) { 0 }
-        val stack = mutableListOf<Int>()
-        for (i in 0 until temperatures.size) {
-            while(stack.isNotEmpty() && temperatures[stack.last()] < temperatures[i]) {
-                val last = stack.removeLast()
-                answers[last] = i - last
+        val result = IntArray(temperatures.size) { 0 }
+        val stack = ArrayDeque<Int>()
+
+        for (i in 0..<temperatures.size) {
+            while (stack.isNotEmpty() && temperatures[stack.last()] < temperatures[i]) {
+                val prevIdx = stack.removeLast()
+                result[prevIdx] = i - prevIdx
             }
             stack.add(i)
         }
-        return answers
+
+        return result
     }
 
     private data class Input(val temperatures: IntArray)
