@@ -59,7 +59,12 @@ Started with Algomaster 75, but soon realized I need to deep dive on specific to
 - Min Stack [NOT_SOLVED] (had not thought about the most obvious thing for keeping the minimum)
 - Largest Rectangle in Histogram [NOT_SOLVED]
 - Online Stock Span [SOLVED_SUBOPTIMAL]
-- Next Greater Element II [SOLVED_SUBOPTIMAL] (did not find a simpler way to iterate over the array) 
+- Next Greater Element II [SOLVED_SUBOPTIMAL] (did not find a simpler way to iterate over the array)
+- Car Fleet [NOT_SOLVED] then [SOLVED_PERFECTLY]
+- Daily Temperatures [NOT_SOLVED] then [SOLVED_PERFECTLY]
+- Final Prices With a Special Discount In a Shop [NOT_SOLVED]
+- Next Greater Element I [NOT_SOLVED]
+- Shortest Unsorted Continuous Subarray [NOT_SOLVED]
 
 ## Queues
 - Sliding Window Maximum [NOT_SOLVED] 
