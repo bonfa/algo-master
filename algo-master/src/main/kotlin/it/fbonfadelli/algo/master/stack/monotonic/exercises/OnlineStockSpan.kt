@@ -8,13 +8,16 @@ class OnlineStockSpan {
         fun main() {
             println("ONLINE STOCK SPAN")
 
-            val inputs = listOf(Input(intArrayOf(100, 80, 60, 70, 60, 75, 85)))
+            val inputs = listOf(
+                Input(intArrayOf(100, 80, 60, 70, 60, 75, 85)),
+                Input(intArrayOf(51, 35, 75, 20, 71, 38, 17, 38, 21, 47)),
+            )
 
             inputs.forEachIndexed { index, input -> execute(index, input) }
         }
 
         private fun execute(index: Int, input: Input) {
-            println("CASE ${0}:")
+            println("CASE ${index + 1}:")
             println("Input: " + "s='${input.stockPrices.printable()}'")
             val stockSpanner = StockSpanner()
             val output = input.stockPrices.map { stockSpanner.next(it) }
@@ -24,30 +27,22 @@ class OnlineStockSpan {
     }
 
     class StockSpanner {
-        private val prices = mutableListOf<Int>()
-        var lastIndex = -1
+        private val stack = ArrayDeque<DailyPrice>()
+        private var dayNumber = 0
 
         fun next(price: Int): Int {
-            lastIndex++
-            prices.add(price)
-
-            return calculateSpan()
-        }
-
-        private fun calculateSpan(): Int {
-            val price = prices[lastIndex]
-            var span = 1
-
-            var i = lastIndex - 1
-            while(i >= 0) {
-                if (prices[i] > price)
-                    break
-
-                i--
-                span++
+            while (stack.isNotEmpty() && stack.last().price <= price) {
+                stack.removeLast()
             }
+
+            val span = if (stack.isEmpty()) dayNumber + 1 else dayNumber - stack.last().dayNumber
+            stack.add(DailyPrice(dayNumber, price))
+
+            dayNumber++
             return span
         }
+
+        data class DailyPrice(val dayNumber: Int, val price: Int)
     }
 
     private data class Input(val stockPrices: IntArray)

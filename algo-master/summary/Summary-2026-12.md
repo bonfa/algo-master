@@ -58,7 +58,7 @@ Started with Algomaster 75, but soon realized I need to deep dive on specific to
 - Valid Parentheses [SOLVED_SUBOPTIMAL]
 - Min Stack [NOT_SOLVED] (had not thought about the most obvious thing for keeping the minimum)
 - Largest Rectangle in Histogram [NOT_SOLVED]
-- Online Stock Span [SOLVED_SUBOPTIMAL]
+- Online Stock Span [SOLVED_SUBOPTIMAL] then [SOLVED_PERFECTLY]
 - Next Greater Element II [SOLVED_SUBOPTIMAL] (did not find a simpler way to iterate over the array)
 - Car Fleet [NOT_SOLVED] then [SOLVED_PERFECTLY]
 - Daily Temperatures [NOT_SOLVED] then [SOLVED_PERFECTLY]
