@@ -28,21 +28,21 @@ class NextGreaterElementI {
     }
 
     fun execute(nums1: IntArray, nums2: IntArray): IntArray {
-        val stack = mutableListOf<Int>()
-        val nums2GreaterElementByValue = IntArray(10_001) { -1 }
-
-        for (j in 0 until nums2.size) {
-            while (stack.isNotEmpty() && nums2[j] > stack.last()) {
-                nums2GreaterElementByValue[stack.removeLast()] = nums2[j]
+        val stack = ArrayDeque<Int>()
+        val map = mutableMapOf<Int, Int>()
+        for (i in 0..<nums2.size) {
+            while(stack.isNotEmpty() && nums2[stack.last()] < nums2[i]) {
+                map[nums2[stack.removeLast()]] = nums2[i]
             }
-            stack.add(nums2[j])
+            stack.add(i)
         }
 
-        for (i in 0 until nums1.size) {
-            nums1[i] = nums2GreaterElementByValue[nums1[i]]
+        val result = IntArray(nums1.size)
+        for (j in 0..<nums1.size) {
+            result[j] = map[nums1[j]] ?: -1
         }
 
-        return nums1
+        return result
     }
 
     private data class Input(val nums1: IntArray, val nums2: IntArray)
