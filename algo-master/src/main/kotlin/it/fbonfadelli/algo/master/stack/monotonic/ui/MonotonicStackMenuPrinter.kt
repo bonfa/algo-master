@@ -10,6 +10,7 @@ import it.fbonfadelli.algo.master.stack.monotonic.exercises.FinalPricesWithASpec
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.NextGreaterElementI
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.NextGreaterElementII
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.OnlineStockSpan
+import it.fbonfadelli.algo.master.stack.monotonic.exercises.RemoveKDigits
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.ShortestUnsortedContinuousSubarray
 
 object MonotonicStackMenuPrinter {
@@ -26,6 +27,7 @@ object MonotonicStackMenuPrinter {
         println("8. Shortest Unsorted Continuous Subarray")
         println("9. Car Fleet")
         println("10. Next Greater Element II")
+        println("11. Remove k digits")
         println()
         println(Common.Messages.EXIT)
         println(Common.Messages.BACK)
@@ -41,6 +43,7 @@ object MonotonicStackMenuPrinter {
             "8" -> ShortestUnsortedContinuousSubarray.main()
             "9" -> CarFleet.main()
             "10" -> NextGreaterElementII.main()
+            "11" -> RemoveKDigits.main()
 
             Common.Commands.EXIT -> Common.Actions.sayGoodByeAndExit()
             Common.Commands.BACK -> Common.Actions.goBackToMainMenu()
