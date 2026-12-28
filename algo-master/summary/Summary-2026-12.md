@@ -62,11 +62,12 @@ Started with Algomaster 75, but soon realized I need to deep dive on specific to
 - Next Greater Element II [SOLVED_SUBOPTIMAL] (did not find a simpler way to iterate over the array)
 - Car Fleet [NOT_SOLVED] then [SOLVED_PERFECTLY]
 - Daily Temperatures [NOT_SOLVED] then [SOLVED_PERFECTLY]
-- Final Prices With a Special Discount In a Shop [NOT_SOLVED]
+- Final Prices With a Special Discount In a Shop [NOT_SOLVED] then [SOLVED_PERFECTLY] 
 - Next Greater Element I [NOT_SOLVED], then [SOLVED_SUBOPTIMAL] (could reduce more the structures used) 
 - Shortest Unsorted Continuous Subarray [NOT_SOLVED]
 - Remove k digits [NOT_SOLVED] then [SOLVED_PERFECTLY]
 - Remove Duplicate Letters [NOT_SOLVED]
+- 
 
 ## Queues
 - Sliding Window Maximum [NOT_SOLVED] 

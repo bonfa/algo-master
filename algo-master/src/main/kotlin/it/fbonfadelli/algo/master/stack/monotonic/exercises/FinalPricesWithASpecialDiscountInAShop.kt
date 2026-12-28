@@ -29,19 +29,18 @@ class FinalPricesWithASpecialDiscountInAShop {
     }
 
     fun execute(prices: IntArray): IntArray {
-        val result = prices.copyOf()
+        val stack = ArrayDeque<Int>() //indexes
+        val answers = prices.copyOf()
 
-        val stack = ArrayDeque<Int>()
-        for (i in 0..prices.size-1) {
-            while(stack.isNotEmpty() && prices[stack.last()] >= prices[i]) {
-                val idx = stack.removeLast()
-                result[idx] -= prices[i]
+        for (j in 0..<prices.size) {
+            while (stack.isNotEmpty() && prices[stack.last()] >= prices[j]) {
+                val i = stack.removeLast()
+                answers[i] = prices[i] - prices[j]
             }
-
-            stack.add(i)
+            stack.add(j)
         }
 
-        return result
+        return answers
     }
 
     private data class Input(val nums: IntArray)
