@@ -68,6 +68,7 @@ Started with Algomaster 75, but soon realized I need to deep dive on specific to
 - Remove k digits [NOT_SOLVED] then [SOLVED_PERFECTLY]
 - Remove Duplicate Letters [NOT_SOLVED]
 - 132 Pattern [NOT_SOLVED] then [NOT_SOLVED]
+- Max width ramp [NOT_SOLVED]
 
 ## Queues
 - Sliding Window Maximum [NOT_SOLVED] 
