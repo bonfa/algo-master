@@ -9,6 +9,7 @@ import it.fbonfadelli.algo.master.stack.monotonic.exercises.DailyTemperatures
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.FinalPricesWithASpecialDiscountInAShop
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.NextGreaterElementI
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.NextGreaterElementII
+import it.fbonfadelli.algo.master.stack.monotonic.exercises.NextGreaterNodeInLinkedList
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.OnlineStockSpan
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.RemoveKDigits
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.ShortestUnsortedContinuousSubarray
@@ -28,6 +29,7 @@ object MonotonicStackMenuPrinter {
         println("9. Car Fleet")
         println("10. Next Greater Element II")
         println("11. Remove k digits")
+        println("12. Next Greater Node In Linked List")
         println()
         println(Common.Messages.EXIT)
         println(Common.Messages.BACK)
@@ -44,6 +46,7 @@ object MonotonicStackMenuPrinter {
             "9" -> CarFleet.main()
             "10" -> NextGreaterElementII.main()
             "11" -> RemoveKDigits.main()
+            "12" -> NextGreaterNodeInLinkedList.main()
 
             Common.Commands.EXIT -> Common.Actions.sayGoodByeAndExit()
             Common.Commands.BACK -> Common.Actions.goBackToMainMenu()

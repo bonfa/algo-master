@@ -70,6 +70,7 @@ Started with Algomaster 75, but soon realized I need to deep dive on specific to
 - 132 Pattern [NOT_SOLVED] then [NOT_SOLVED]
 - Max width ramp [NOT_SOLVED]
 - Max chunks to make sorted [NOT_SOLVED]
+- Next Greater Node In Linked List [SOLVED_PERFECTLY]
 
 ## Queues
 - Sliding Window Maximum [NOT_SOLVED] 
