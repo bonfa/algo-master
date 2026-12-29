@@ -11,6 +11,7 @@ import it.fbonfadelli.algo.master.stack.monotonic.exercises.OnlineStockSpan
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.RemoveKDigits
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.ShortestUnsortedContinuousSubarray
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.SumOfSubarrayMinimums
+import it.fbonfadelli.algo.master.stack.monotonic.exercises.SumOfSubarrayRange
 
 object MonotonicStackMenuPrinter {
 
@@ -29,6 +30,7 @@ object MonotonicStackMenuPrinter {
         println("11. Remove k digits")
         println("12. Next Greater Node In Linked List")
         println("13. Sum of Subarray Minimums")
+        println("14. Sum of Subarray Ranges")
         println()
         println(Common.Messages.EXIT)
         println(Common.Messages.BACK)
@@ -47,6 +49,7 @@ object MonotonicStackMenuPrinter {
             "11" -> RemoveKDigits.main()
             "12" -> NextGreaterNodeInLinkedList.main()
             "13" -> SumOfSubarrayMinimums.main()
+            "14" -> SumOfSubarrayRange.main()
 
             Common.Commands.EXIT -> Common.Actions.sayGoodByeAndExit()
             Common.Commands.BACK -> Common.Actions.goBackToMainMenu()
