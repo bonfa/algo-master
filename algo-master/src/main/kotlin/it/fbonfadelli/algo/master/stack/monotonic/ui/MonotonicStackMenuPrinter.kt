@@ -1,9 +1,6 @@
 package it.fbonfadelli.algo.master.stack.monotonic.ui
 
 import it.fbonfadelli.algo.master.Common
-import it.fbonfadelli.algo.master.stack.generic.exercises.RemoveAllAdjacentDuplicatesInString
-import it.fbonfadelli.algo.master.stack.generic.exercises.RemovingStarsFromAString
-import it.fbonfadelli.algo.master.stack.generic.exercises.ValidParentheses
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.CarFleet
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.DailyTemperatures
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.FinalPricesWithASpecialDiscountInAShop
@@ -13,6 +10,7 @@ import it.fbonfadelli.algo.master.stack.monotonic.exercises.NextGreaterNodeInLin
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.OnlineStockSpan
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.RemoveKDigits
 import it.fbonfadelli.algo.master.stack.monotonic.exercises.ShortestUnsortedContinuousSubarray
+import it.fbonfadelli.algo.master.stack.monotonic.exercises.SumOfSubarrayMinimums
 
 object MonotonicStackMenuPrinter {
 
@@ -30,6 +28,7 @@ object MonotonicStackMenuPrinter {
         println("10. Next Greater Element II")
         println("11. Remove k digits")
         println("12. Next Greater Node In Linked List")
+        println("13. Sum of Subarray Minimums")
         println()
         println(Common.Messages.EXIT)
         println(Common.Messages.BACK)
@@ -47,6 +46,7 @@ object MonotonicStackMenuPrinter {
             "10" -> NextGreaterElementII.main()
             "11" -> RemoveKDigits.main()
             "12" -> NextGreaterNodeInLinkedList.main()
+            "13" -> SumOfSubarrayMinimums.main()
 
             Common.Commands.EXIT -> Common.Actions.sayGoodByeAndExit()
             Common.Commands.BACK -> Common.Actions.goBackToMainMenu()

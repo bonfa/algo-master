@@ -71,6 +71,7 @@ Started with Algomaster 75, but soon realized I need to deep dive on specific to
 - Max width ramp [NOT_SOLVED]
 - Max chunks to make sorted [NOT_SOLVED]
 - Next Greater Node In Linked List [SOLVED_PERFECTLY]
+- Sum of subarray minimums [NOT_SOLVED] then [NOT_SOLVED] then [SOLVED_PERFECTLY] 
 
 ## Queues
 - Sliding Window Maximum [NOT_SOLVED] 
