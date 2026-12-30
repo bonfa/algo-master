@@ -74,6 +74,7 @@ Started with Algomaster 75, but soon realized I need to deep dive on specific to
 - Sum of subarray minimums [NOT_SOLVED] then [NOT_SOLVED] then [SOLVED_PERFECTLY]
 - Sum of subarray ranges [NOT_SOLVED] then [SOLVED_ALMOST_PERFECTLY] (complexity was same as optimal, could reduce more the structures used)
 - Largest Rectangle in Histogram [NOT_SOLVED] then [NOT_SOLVED]
+- Maximal Rectangle [NOT_SOLVED]
 
 ## Queues
 - Sliding Window Maximum [NOT_SOLVED] 
