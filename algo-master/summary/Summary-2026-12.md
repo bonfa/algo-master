@@ -76,6 +76,7 @@ Started with Algomaster 75, but soon realized I need to deep dive on specific to
 - Largest Rectangle in Histogram [NOT_SOLVED] then [NOT_SOLVED]
 - Maximal Rectangle [NOT_SOLVED]
 - Number of Visible People in a Queue [NOT_SOLVED]
+- Create Maximum Number [NOT_SOLVED]
 
 ## Queues
 - Sliding Window Maximum [NOT_SOLVED] 
